@@ -2,7 +2,7 @@
 
 FDMS
 
-`Convert all transfer matrix variables to 1.0.0.0 (except National Account (volume)) and splice in country desk forecast							
+Convert all transfer matrix variables to 1.0.0.0 (except National Account (volume)) and splice in country desk forecast							
 Group: Variable in Transfer Matrix Variables							
 	{VariableParameter1} = addtail({Variable}, ".1.0.0.0")						
 	{Country}|{VariableParameter1}.Scale[t] = {Country}|{Variable}.Scale[t]						
@@ -19,4 +19,3 @@ Group: Variable in Transfer Matrix Variables
 							{Country}|{VariableParameter1}[t] = buttsplice(ratiosplice(AMECO Historical!{Country}|{VariableParameter1}[t], {Country}|{Variable}[t], MsSpliceDirection.Forward), {Country}|{Variable}[t], MsSpliceDirection.Forward)
 			{Country}|{VariableParameter1}.Source[t] = iin(AMECO Historical!{Country}|{VariableParameter1}[t], iin({Country}|{Variable}[t], "", "Country desk forecast")), (Now-5)-(Now+5)				
 		Else					
-`
