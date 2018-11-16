@@ -7,3 +7,5 @@ The different sections of the document are:
 1. Anaconda: Python Distribution.
 1. PyCharm: Integrated Development Environment (IDE).
 1. GitHub: Version Control.
+1. Python Debugger
+1. Pytest
