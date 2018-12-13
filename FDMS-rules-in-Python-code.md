@@ -5,7 +5,7 @@ this is example code
 {Country}|USGN.1.0.0.0[t] = buttsplice(AMECO Historical!{Country}|USGN.1.0.0.0[t], ignoremissingsum({Country}|UVGD[t], {Country}|UBRA[t], {Country}|UBTA[t], -{Country}|UCPH[t], -{Country}|UCTG[t]), MsSpliceDirection.Forward)
 
 ### Python
-`
+
 #### USGN.1.0.0.0
 
         addends = {'USGN.1.0.0.0': ['UVGD', 'UBRA', 'UBTA', '-UCPH', '-UCTG']}
