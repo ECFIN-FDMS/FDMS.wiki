@@ -81,13 +81,64 @@ https://git-scm.com/download/win
 
 ### Working with GitHub
 
-#### clone a GIT repository
-
-
-
 ![git2](https://user-images.githubusercontent.com/26038531/48558537-caaa9100-e8e9-11e8-8a9f-64193b5fdbfe.JPG)
 
 ![git3](https://user-images.githubusercontent.com/26038531/48558558-d72ee980-e8e9-11e8-9872-d4015899feef.JPG)
 
 ![git4](https://user-images.githubusercontent.com/26038531/48558570-e150e800-e8e9-11e8-950e-9e00d42c4c75.JPG)
 
+### 1.3 PyCharm: Integrated Development Environment (IDE)
+
+https://www.jetbrains.com/pycharm/download/#section=windows
+
+The Pycharm version to download is the Community version.
+
+pycharm1
+
+pycharm2
+
+pycharm3
+
+pycharm4
+
+pycharm5
+
+Get the anaconda Prompt running in the PyCharm Terminal.
+In PyCharm, File menu, Settings > Tools > Terminal, change the Shell path as following:
+
+cmd.exe "/K" "C:\python\anaconda\Scripts\activate.bat" "C:\python\anaconda"
+
+Here we assume that the directory where anaconda is installed is C:\python\anaconda, otherwise replace accordingly.
+
+pycharm
+
+Close the Terminal and reopen it, you will get the Anaconda Prompt.
+
+pycharm terminal
+
+Start Working with Pycharm! :-)
+To Start working with Pycharm, you can open one project from the ECFIN/FDMS repository:
+
+Download Zip the branch Staging and unzip it to a local folder in your PC, lets say to: C:\files\gitrepo
+
+branch
+
+download zip
+
+Then you will get all the files in the directory:
+
+C:\files\gitrepo\FDMS-staging
+
+In PyCharm, then, open the directory that you just created e.g C:\gitrepo\FDMS-staging. Once, it appears in the project window, right-click and select the option 'Open in Terminal'. This will open the terminal of PyCharm in the folder of the project just created. Once there, in order to see the example code, open in PyCharm the file: FDMS-staging\fdms\tests\test_country_calculations
+
+In order to test this code, write:
+
+pytest
+
+in the PyCharm terminal.
+
+If the path of the test_country_calculations file appears in the PyCharm terminal the installation of PyCharm together with Anaconda is succesful!.
+
+pytest test
+
+In the next chapters, we will learn more about the Git repository, working, debugging and pytest(ing) with the python code. The fun just starts!!!
