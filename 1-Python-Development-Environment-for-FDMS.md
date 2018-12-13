@@ -7,11 +7,8 @@ Ths document is written based on the Anaconda Python distribution 5.3, Python ve
 The different sections of the document are:
 
 * Anaconda: Python Distribution.
+* Git: Version Control.
 * PyCharm: Integrated Development Environment (IDE).
-* GitHub: Version Control.
-* Pytest
-* Python Debugger
-* Python Debugging with Pytest
 
 ### 1.1 Anaconda
 
